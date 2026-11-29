@@ -163,3 +163,5 @@ We want the Turi Create community to be as welcoming and inclusive as possible, 
 - 上游：apple/turicreate（已归档，末次提交 2023-11）
 - 许可：BSD-3-Clause（归外，可按许可对外服务）
 - 保存定位：架构深读素材；按「已定格上游」口径研究
+- 保存价值：Apple 机器学习工具样本：易用性设计与平台绑定的取舍参照
+- 利用方案：深读（易用性与平台绑定取舍）；考题已提炼
