@@ -165,3 +165,9 @@ We want the Turi Create community to be as welcoming and inclusive as possible, 
 - 保存定位：架构深读素材；按「已定格上游」口径研究
 - 保存价值：Apple 机器学习工具样本：易用性设计与平台绑定的取舍参照
 - 利用方案：深读（易用性与平台绑定取舍）；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of apple/turicreate. The upstream project has been archived and is no longer actively maintained; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
